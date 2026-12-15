@@ -37,3 +37,6 @@ or is he just channeling Otto von Bismarck?
 `The_Ferengi_Paradox.md`<br>
 Recherche assistée par l'intelligence artificielle de Google.<br>
 Arnold Gehring, MicroGoV llc
+
+#### By the way, they did not actually vote "no," did they? Did you catch that? They got outfoxed.
+
